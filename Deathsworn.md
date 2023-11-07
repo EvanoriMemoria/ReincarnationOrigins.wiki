@@ -1,6 +1,4 @@
 ## Deathsworn
-<details>
-<summary>Spoiler</summary>
 
 Forked from the Origins++ deathsworn, I've completely overhauled the class. Follow the advancement tree to progress! This is a summon heavy class, putting emphasis on combat through minions, you must kill hostile mobs in the world yourself to summon them. Most minions summoned will remove a number of your maximum hearts, but you start with more than normal. 
 
@@ -20,4 +18,3 @@ Forked from the Origins++ deathsworn, I've completely overhauled the class. Foll
 - Blood Cost: Every minion summoned costs you maximum hearts.
 - Backline: You deal much less damage in melee.
 - Stains of the Occult: Villagers refuse to trade with you.
-</details>
