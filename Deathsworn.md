@@ -18,3 +18,14 @@ Forked from the Origins++ deathsworn, I've completely overhauled the class. Foll
 - Blood Cost: Every minion summoned costs you maximum hearts.
 - Backline: You deal much less damage in melee.
 - Stains of the Occult: Villagers refuse to trade with you.
+
+# Deathsworn Minion List
+
+## Ancient Drowned
+## Drowned
+## Husk
+## Mighty Drowned
+## Skeleton
+## Stray
+## Wither Skeleton
+## Zombie
