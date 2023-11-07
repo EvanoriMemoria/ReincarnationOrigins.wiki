@@ -1,0 +1,8 @@
+- Ancient Drowned
+- Drowned
+- Husk
+- Mighty Drowned
+- Skeleton
+- Stray
+- Wither Skeleton
+- Zombie
